@@ -1,0 +1,82 @@
+{
+  "name": "sanity-plugin-consentify",
+  "version": "1.0.0",
+  "description": "Consentify cookie consent banner for sites built with Sanity: a setup tool in Sanity Studio and a script component for your React or Next.js frontend.",
+  "keywords": [
+    "sanity",
+    "sanity-plugin",
+    "sanity-tool",
+    "cookie-consent",
+    "cookie-banner",
+    "consent-mode",
+    "gdpr",
+    "consentify"
+  ],
+  "homepage": "https://www.consentify.app",
+  "bugs": {
+    "url": "https://github.com/Victoraareskjold/consentify-sanity/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Victoraareskjold/consentify-sanity.git"
+  },
+  "license": "MIT",
+  "author": "Consentify (https://www.consentify.app)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./script": {
+      "types": "./dist/script.d.ts",
+      "default": "./dist/script.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run lint && npm test"
+  },
+  "peerDependencies": {
+    "@sanity/ui": "^2 || ^3 || ^4",
+    "react": "^18 || ^19",
+    "sanity": "^3 || ^4 || ^5 || ^6 || ^7"
+  },
+  "peerDependenciesMeta": {
+    "@sanity/ui": {
+      "optional": true
+    },
+    "sanity": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@sanity/ui": "latest",
+    "@types/react": "latest",
+    "eslint": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "sanity": "latest",
+    "styled-components": "latest",
+    "typescript": "latest",
+    "typescript-eslint": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
