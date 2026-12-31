@@ -20,7 +20,7 @@ Consentify has a free plan. See [consentify.app](https://www.consentify.app) for
 
 ## Requirements
 
-Sanity Studio v3 or newer. The frontend components need React 18 or 19. The package is ESM only.
+Sanity Studio v6 (6.27 or later) or v7, and Node.js 22.12 or later. The frontend components need React 19.2 or later. The package is ESM only.
 
 ## Setup
 

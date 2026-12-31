@@ -50,22 +50,21 @@
     "test": "npm run build && node --test test/*.test.js",
     "prepublishOnly": "npm run lint && npm test"
   },
+  "dependencies": {
+    "@sanity/ui": "^4.4.14"
+  },
   "peerDependencies": {
-    "@sanity/ui": "^2 || ^3 || ^4",
-    "react": "^18 || ^19",
-    "sanity": "^3 || ^4 || ^5 || ^6 || ^7"
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "peerDependenciesMeta": {
-    "@sanity/ui": {
-      "optional": true
-    },
     "sanity": {
       "optional": true
     }
   },
   "devDependencies": {
     "@eslint/js": "latest",
-    "@sanity/ui": "latest",
     "@types/react": "latest",
     "eslint": "latest",
     "eslint-plugin-react-hooks": "latest",
@@ -77,6 +76,6 @@
     "typescript-eslint": "latest"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   }
 }
